@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ede3f4"/>
+      <stop offset="1" stop-color="#f6e7dd"/>
+    </linearGradient>
+    <radialGradient id="crownm" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#cddcac"/>
+      <stop offset="1" stop-color="#a5bf86"/>
+    </radialGradient>
+    <linearGradient id="trunkm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b79b86"/>
+      <stop offset="1" stop-color="#8f7562"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bgm)"/>
+  <g transform="translate(128,128) scale(0.5)">
+    <path d="M0 402 Q256 362 512 402 L512 512 L0 512 Z" fill="#e4d6c4"/>
+    <path d="M244 398 C240 322 236 282 233 244 C246 210 268 210 281 244 C278 282 274 322 270 398 Z" fill="url(#trunkm)"/>
+    <path d="M233 262 C210 242 190 228 176 202" stroke="#a98d78" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M281 252 C302 234 320 222 332 198" stroke="#a98d78" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M256 158 C238 150 224 138 218 122" stroke="#a98d78" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <ellipse cx="256" cy="150" rx="128" ry="102" fill="url(#crownm)"/>
+    <ellipse cx="186" cy="182" rx="66" ry="52" fill="url(#crownm)" opacity="0.94"/>
+    <ellipse cx="326" cy="182" rx="66" ry="52" fill="url(#crownm)" opacity="0.94"/>
+    <ellipse cx="256" cy="104" rx="78" ry="62" fill="url(#crownm)" opacity="0.96"/>
+    <g fill="#f2c9d4">
+      <circle cx="206" cy="140" r="7"/>
+      <circle cx="252" cy="118" r="7"/>
+      <circle cx="298" cy="148" r="7"/>
+      <circle cx="174" cy="178" r="6"/>
+      <circle cx="338" cy="176" r="6"/>
+      <circle cx="240" cy="188" r="6"/>
+      <circle cx="274" cy="184" r="6"/>
+    </g>
+  </g>
+</svg>

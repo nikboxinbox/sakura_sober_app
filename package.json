@@ -3,18 +3,29 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Node.js + TypeScript project",
-  "main": "dist/index.js",
+  "description": "Сакура — медитативный трекер трезвости с растущим деревом (365 дней). PWA без бэкенда.",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
-    "typecheck": "tsc --noEmit"
+    "dev": "vite",
+    "build": "node scripts/generate-icons.mjs && vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12",
-    "tsx": "^4.23.16",
-    "typescript": "^7.1.2"
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^22.10.5",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.1",
+    "vue-tsc": "^2.2.0"
   },
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
 }
